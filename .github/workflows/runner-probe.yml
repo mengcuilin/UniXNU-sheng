@@ -1,0 +1,46 @@
+name: runner-probe
+on: push
+jobs:
+  probe-linux:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - run: uname -a
+      - run: echo linux-ok
+  probe-mac-intel:
+    runs-on: macos-26-intel
+    timeout-minutes: 8
+    steps:
+      - run: sw_vers
+      - run: uname -m
+      - run: echo intel-ok
+  probe-mac-arm:
+    runs-on: macos-26
+    timeout-minutes: 8
+    steps:
+      - run: sw_vers
+      - run: uname -m
+      - run: echo arm-ok
+name: runner-probe
+on: push
+jobs:
+  probe-linux:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - run: uname -a
+      - run: echo linux-ok
+  probe-mac-intel:
+    runs-on: macos-26-intel
+    timeout-minutes: 8
+    steps:
+      - run: sw_vers
+      - run: uname -m
+      - run: echo intel-ok
+  probe-mac-arm:
+    runs-on: macos-26
+    timeout-minutes: 8
+    steps:
+      - run: sw_vers
+      - run: uname -m
+      - run: echo arm-ok
